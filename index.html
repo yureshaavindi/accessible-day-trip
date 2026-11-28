@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Day Trip</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, sans-serif;
+      color: #183b2b;
+      background: #f5fbf7;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin-bottom: 0.5rem;
+      color: #14532d;
+    }
+
+    .intro {
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    .filter-box {
+      margin: 1.5rem 0;
+      padding: 1rem;
+      border: 2px solid #86b89a;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .filter-box label {
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #places {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .place {
+      padding: 1rem;
+      border: 1px solid #b9d8c2;
+      border-radius: 8px;
+      background: #ffffff;
+      box-shadow: 0 2px 5px rgba(20, 83, 45, 0.08);
+    }
+
+    .place h2 {
+      margin-top: 0;
+      color: #14532d;
+    }
+
+    .access {
+      display: inline-block;
+      padding: 0.35rem 0.6rem;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+
+    .step-free {
+      color: #064e3b;
+      background: #d1fae5;
+    }
+
+    .unknown {
+      color: #713f12;
+      background: #fef3c7;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Accessible Day Trip</h1>
+    <p class="intro">Explore sample places near Arugam Bay and check their access information before you go.</p>
+
+    <div class="filter-box">
+      <label>
+        <input type="checkbox" id="step-free-filter">
+        I need step-free access
+      </label>
+    </div>
+
+    <section id="places" aria-live="polite" aria-label="Places near Arugam Bay">
+      <article class="place" data-access="step-free">
+        <h2>Arugam Bay Beach Viewpoint</h2>
+        <p>A relaxed viewpoint with a firm, level path to the main viewing area.</p>
+        <span class="access step-free">Step-free access</span>
+      </article>
+
+      <article class="place" data-access="unknown">
+        <h2>Lagoon Boat Ride</h2>
+        <p>A peaceful lagoon experience. Please contact the operator to ask about current access arrangements.</p>
+        <span class="access unknown">Access unknown</span>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
