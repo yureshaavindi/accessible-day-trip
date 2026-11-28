@@ -1,0 +1,227 @@
+[
+  {
+    "id": "arugam-bay",
+    "name": "Arugam Bay",
+    "region": "Eastern Province",
+    "summary": "A southeast-coast bay known for surfing and its Indian Ocean setting.",
+    "categories": ["beach", "surfing", "nature"],
+    "budgetLevel": "medium",
+    "accessibility": {
+      "stepFreeAccess": "unknown",
+      "wheelchairAccess": "unknown",
+      "accessibleToilets": "unknown"
+    },
+    "localServices": [
+      {
+        "name": "Surf-point tuk-tuk rides",
+        "note": "Sri Lanka Tourism notes that The Point, Pottuvil Point and Crocodile Rock can be reached by tuk-tuk.",
+        "source": "https://www.srilanka.travel/attractions/arugam-bay"
+      }
+    ],
+    "transportation": [
+      {
+        "mode": "tuk-tuk",
+        "note": "Tuk-tuk travel is documented for reaching nearby surf points; confirm operator details locally.",
+        "source": "https://www.srilanka.travel/attractions/arugam-bay"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Arugam Bay | Sri Lanka Tourism",
+        "url": "https://www.srilanka.travel/attractions/arugam-bay"
+      }
+    ]
+  },
+  {
+    "id": "ella",
+    "name": "Ella",
+    "region": "Uva Province",
+    "summary": "A hill-country town surrounded by cloud forests, tea plantations and views through Ella Gap.",
+    "categories": ["scenic", "nature", "hiking"],
+    "budgetLevel": "medium",
+    "accessibility": {
+      "stepFreeAccess": "unknown",
+      "wheelchairAccess": "unknown",
+      "accessibleToilets": "unknown"
+    },
+    "localServices": [
+      {
+        "name": "Shops and restaurants",
+        "note": "Sri Lanka Tourism describes Ella as having small shops, bars and restaurants.",
+        "source": "https://www.srilanka.travel/attractions/ella"
+      }
+    ],
+    "transportation": [
+      {
+        "mode": "train",
+        "note": "Sri Lanka Tourism reports train connections from Ella to Colombo and Kandy.",
+        "source": "https://www.srilanka.travel/attractions/ella"
+      },
+      {
+        "mode": "bus",
+        "note": "Sri Lanka Tourism reports bus travel from Ella through Ella Gap to Wellawaya.",
+        "source": "https://www.srilanka.travel/attractions/ella"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ella | Sri Lanka Tourism",
+        "url": "https://www.srilanka.travel/attractions/ella"
+      }
+    ]
+  },
+  {
+    "id": "galle-fort",
+    "name": "Galle Fort",
+    "region": "Southern Province",
+    "summary": "A historic fortified old town with colonial-era streets and fortifications beside the sea.",
+    "categories": ["heritage", "culture", "coast"],
+    "budgetLevel": "medium",
+    "accessibility": {
+      "stepFreeAccess": "unknown",
+      "wheelchairAccess": "unknown",
+      "accessibleToilets": "unknown"
+    },
+    "localServices": [
+      {
+        "name": "Old-town shops and cafes",
+        "note": "Sri Lanka Tourism describes Galle Fort as a living fort city with cafes and old shopfronts.",
+        "source": "https://www.srilanka.travel/top-cities"
+      }
+    ],
+    "transportation": [
+      {
+        "mode": "road and rail",
+        "note": "Sri Lanka Tourism provides road and rail travel guidance for tourist towns; confirm current route schedules before travel.",
+        "source": "https://www.srilanka.travel/getting-around"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Galle Port | Sri Lanka Tourism",
+        "url": "https://www.srilanka.travel/ArrivebyaCruise/galle-port.php"
+      },
+      {
+        "title": "Sri Lanka | UNESCO World Heritage Convention",
+        "url": "https://whc.unesco.org/en/statesparties/lk"
+      }
+    ]
+  },
+  {
+    "id": "sigiriya",
+    "name": "Sigiriya",
+    "region": "Central Province",
+    "summary": "An ancient city with palace ruins, gardens and frescoes on and around a large rock.",
+    "categories": ["heritage", "history", "nature"],
+    "budgetLevel": "high",
+    "accessibility": {
+      "stepFreeAccess": "unknown",
+      "wheelchairAccess": "unknown",
+      "accessibleToilets": "unknown"
+    },
+    "localServices": [
+      {
+        "name": "Sigiriya Museum",
+        "note": "Sri Lanka Tourism identifies a museum outside the main entrance.",
+        "source": "https://www.srilanka.travel/attractions/sigiriya"
+      }
+    ],
+    "transportation": [
+      {
+        "mode": "bus",
+        "note": "Sri Lanka Tourism documents regular bus connections between Dambulla and Sigiriya; verify current times locally.",
+        "source": "https://www.srilanka.travel/attractions/sigiriya"
+      },
+      {
+        "mode": "tuk-tuk",
+        "note": "Sri Lanka Tourism documents tuk-tuk travel from Dambulla to Sigiriya; verify current fares locally.",
+        "source": "https://www.srilanka.travel/attractions/sigiriya"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sigiriya | Sri Lanka Tourism",
+        "url": "https://www.srilanka.travel/attractions/sigiriya"
+      },
+      {
+        "title": "Sri Lanka | UNESCO World Heritage Convention",
+        "url": "https://whc.unesco.org/en/statesparties/lk"
+      }
+    ]
+  },
+  {
+    "id": "kandy",
+    "name": "Kandy",
+    "region": "Central Province",
+    "summary": "A lakeside city framed by green hills and known for living traditions and sacred heritage.",
+    "categories": ["culture", "heritage", "nature"],
+    "budgetLevel": "medium",
+    "accessibility": {
+      "stepFreeAccess": "unknown",
+      "wheelchairAccess": "unknown",
+      "accessibleToilets": "unknown"
+    },
+    "localServices": [
+      {
+        "name": "Temple, lake and local culture",
+        "note": "Sri Lanka Tourism identifies the Temple of the Sacred Tooth Relic, Kandy Lake, local food and craftsmanship as visitor services and experiences.",
+        "source": "https://www.srilanka.travel/places/kandy"
+      }
+    ],
+    "transportation": [
+      {
+        "mode": "train",
+        "note": "Sri Lanka Tourism identifies an intercity express rail service between Colombo and Kandy.",
+        "source": "https://srilanka.travel/marvels-of-sri-lanka/airports/getting-around"
+      },
+      {
+        "mode": "bus",
+        "note": "Sri Lanka Tourism documents bus services to Kandy; confirm current routes and times before travel.",
+        "source": "https://srilanka.travel/marvels-of-sri-lanka/airports/getting-around"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kandy | Sri Lanka Tourism",
+        "url": "https://www.srilanka.travel/places/kandy"
+      },
+      {
+        "title": "Sri Lanka | UNESCO World Heritage Convention",
+        "url": "https://whc.unesco.org/en/statesparties/lk"
+      }
+    ]
+  },
+  {
+    "id": "mirissa",
+    "name": "Mirissa",
+    "region": "Southern Province",
+    "summary": "A south-coast town with a popular beach, fishing port and ocean activities.",
+    "categories": ["beach", "coast", "wildlife"],
+    "budgetLevel": "medium",
+    "accessibility": {
+      "stepFreeAccess": "unknown",
+      "wheelchairAccess": "unknown",
+      "accessibleToilets": "unknown"
+    },
+    "localServices": [
+      {
+        "name": "Whale-watching operators",
+        "note": "Sri Lanka Tourism identifies whale- and dolphin-watching operators in Mirissa; verify operator safety, availability and current conditions before booking.",
+        "source": "https://www.srilanka.travel/attractions/mirissa"
+      }
+    ],
+    "transportation": [
+      {
+        "mode": "road transport",
+        "note": "Sri Lanka Tourism provides general road, taxi and tuk-tuk guidance for Sri Lankan tourist centres; confirm current local options.",
+        "source": "https://www.srilanka.travel/getting-around"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mirissa | Sri Lanka Tourism",
+        "url": "https://www.srilanka.travel/attractions/mirissa"
+      }
+    ]
+  }
+]
